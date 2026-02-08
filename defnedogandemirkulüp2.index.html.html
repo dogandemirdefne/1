@@ -1,0 +1,141 @@
+
+<html>
+<head>
+<style>
+ol{
+	color: #930000;
+}
+
+	body {
+		background-color: #dcdcdc;
+	}
+	p{
+        
+		front-famliy: courier;
+		color:#8b0000;
+	}
+	h3{
+		 font-family: tahoma;
+		color:#800000;
+	}
+		
+		h1{
+			 font-family: tahoma;
+			color:#800000;
+		}
+	
+	</style>
+	
+	<title>Basit html örneği</title>
+</head>
+<body  bgcolor="#f7f7ff">
+
+<center>
+	<h1>Hoş Geldiniz</h1>
+	<p style="color:#8b0000"><front size="3">Bu sayfa <b> CSS kullanılarak </b> temel html etiketleri ve özellikleriyle hazırlandı. Öğrencikler bunu kopyalayıp kendi içeriğini ekleyebilir.</front></p>
+</center>
+<hr>
+<h2 align="left"><font color="#8b0000" style="font-family: tahoma;">Bölümler</font></h2>
+<ul>
+	<li><a href="#hakkında">Hakkında</a></li>
+	<li><a href="#liste">Liste ve Maddeler</a></li>
+	<li><a href="#resim">Resim Örneği</a></li>
+	<li><a href="#tablo">Tablo Örneği</a></li>
+	<li><a href="#görev">Kısa Görev</a></li>
+</ul>
+
+<h3> Hakkında</h3>
+<p style="color:#800000">Bu web sayfası, html örneğine yeni başlayan 6. sınıf öğrencileri için örnek içerik barındırır.Aşağıdaki etiketleri gösterir:
+	<b>&lt;h1&gt;,&lt;h2&gt;,&lt;p&gt;,&lt;ul&gt;&lt;ol&gt;,&lt;img&gt;,&lt;table&gt;,&lt;a&gt;,&lt;form&gt;</b>.</p>
+
+<h3 stayle="#8b3a3a"id="liste">Liste ve Maddeler</h3>
+<p>Madde işaretli liste</p>
+<ul>
+	<li>HTML temellerini öğren</li>
+	<li>Basit bir sayfa oluştur</li>
+	<li>Öğretmene göster</li>
+</ul>
+<p>Sıralı Liste (adım,adım)</p>
+<ol>
+	<li>Yeni bir dosya oluştur: <b>ornek.html</b></li>
+	<li>Yukarıdaki kodu yapıştır</li>
+	<li>Tarayıcıda aç</li>
+</ol>
+
+<h3 id="resim">Resim Örneği</h3>
+<p>Resim eklemek için &lt;img&gt; kullanılır.(İnternetten resim bağlamak için url kullanın veya bilgiseyardan gösterin.)</p>
+<center>
+	<img src="yeni klasör/1.jpg.png" alt="1" width="600px"height="400px" />
+	<p><small>Resmi değiştirmek için <code>src</code>değerini değiştirin.</small></p>
+</center>
+<h3 id="tablo">Tablo Örneği</h3>
+<p>Basit bir tablo (notlar tablosu örneği):</p>
+<table border="1" cellpadding="7" cellspacing="1">
+<tr bgcolor="#8b0000">
+	<th>Öğrenci</th>
+	<th>Matematik</th>
+	<th>Fen</th>
+</tr>
+<tr>
+<td>Ali</td>
+<td align="center">85</td>
+<td aling="center">90</td>
+</tr>
+<tr>
+<td>Ayşe</td>
+<td style="text-align: center;"> 92</td>
+<td aling="center">95</td>
+</tr>
+</table>
+<h3 id="görev">Kısa Görev</h3>
+<p>Öğrenciler için ödev talimatı (örnek):</p>
+<ol>
+	<li>Bu dosyayı kaydedin ve açın.</li>
+	<li>Başlığı kendi ismizle değiştirin.</li>
+	<li>3 madde ekleyin:Hobiniz,en sevdiğiniz ders,en sevdiğiniz yemek.</li>
+	<li>Tabloya kendi notlarınızı ekleyin.</li>
+</ol>
+<h3>Hızlı İletişim Formu (Basit)</h3>
+<form action="#" method="get">
+	<h5>Adınız:</h5><input type="text" name="isim"><br/>
+	<h5>Soyadınız:</h5><input type="text" name="soyad">
+	
+		<br><br>
+		<label for="masaj">Kısa Mesaj:</label><br>
+		<textarea id="mesaj"name="masaj"rows="4"cols="40">
+		</textarea><br><br>
+		<input type="sumbit" value="Gönder">
+</form>
+
+<h5>Adresiniz</h5>
+<textarea name="Adres"rows="10"cols="30"></textarea>
+<p>
+	<a href="http://www.abecem.net">Renk Kodları</a>
+
+	<h3>Otomatik Doldurma Listesi(datalist)</h3>
+<p>Açılır bir menüden liste oluşturup seçmeyi sağlar.</p><br/>
+	<datalist id="dersListesi">
+	<option value="Türk Dili ve Edebiyatı">
+	<option value="Matematik">
+	<option value="Tarih">
+	<option value="Coğrafya">
+    <option value="Felsefe">
+ </datalist>
+ <input list="dersListesi" name="dersler"><br/>
+ <br>
+ <a href="https://sinpas.com.tr/liveinsinpas/en-cok-merak-edilen-10-resim">
+  <button style="bgcolor:white;color:darkred;">Resim</button>
+</a><br/>
+<br>
+<a href="#top">
+	<button>Başa Dön</button>
+</a>
+<hr>
+<p id="hakkında"><small>Not bu örnek <b>CSS kullanılmıyor</b>.Renk,hizalama ve boyut gibi görsel değişiklikler için HTML'nin bazı özellikleri (ör.<code>bgcolor</code>,<code>algin</code>,<code>width</code>,<code>&lt;font&gt;</code>)kullanıldı bunlar basit öğretim amaçlıdır.</small></p>
+<center>
+	<p>Başka bir sürüm isterseniz (ör.renkler farklı yapma,yeni bölüm ekleme)söyleyin-ben güncellerim.</p>
+</center>
+
+
+</body>
+</html>
